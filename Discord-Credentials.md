@@ -41,7 +41,7 @@ DISCORD_TOKEN=your_token_here
 
 To add the bot to your server, open **Installation** in the left sidebar.
 
-<img width="1397" height="223" alt="image" src="https://github.com/user-attachments/assets/91ac6f79-4c6a-48d9-8357-aca5efdbfc13" />
+<img width="864" height="238" alt="image" src="https://github.com/user-attachments/assets/3e91fc86-3723-4996-8510-3016516eb606" />
 
 Copy the install link and open it in your browser. Discord will then ask which server you want to add the bot to.
 
