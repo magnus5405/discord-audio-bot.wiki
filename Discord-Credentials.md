@@ -56,6 +56,8 @@ You now have:
 
 Your bot is ready to be used by the application.
 
+---
+
 # Discord server ID
 <img width="874" height="112" alt="image" src="https://github.com/user-attachments/assets/9904a9ff-d119-4396-a62c-c06aeaae4858" />
 
@@ -85,3 +87,5 @@ Then click **Copy Server ID**.
 ---
 
 You now have the Discord server ID for your server needed by the application.
+
+---
