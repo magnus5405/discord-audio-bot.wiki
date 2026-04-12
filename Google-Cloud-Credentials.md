@@ -7,6 +7,18 @@ We recommend **v2** because the speech recognition quality is significantly bett
 
 ---
 
+# Enable the API for your project
+
+<img width="533" height="273" alt="image" src="https://github.com/user-attachments/assets/d809d456-69f6-4ba7-b5a0-915f5afea37c" />
+
+If you have not already created a project, create one now.
+
+After that go to: https://console.cloud.google.com/speech/overview
+
+And enable the API for the project.
+
+---
+
 # Speech-to-Text v1
 
 <img width="879" height="232" alt="image" src="https://github.com/user-attachments/assets/581ac7e5-2ed3-4664-b25d-db374e47287b" />
