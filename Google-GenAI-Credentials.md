@@ -28,7 +28,15 @@ GOOGLE_GEMINI_API_KEY=your_api_key_here
 
 ## Google Cloud
 
-Go to:  
+If you have not already created a project, create one now.
+
+After that go to: https://console.cloud.google.com/marketplace/product/google/generativelanguage.googleapis.com
+
+<img width="780" height="280" alt="image" src="https://github.com/user-attachments/assets/e3a416e1-1d1b-4083-b042-0842a95312fe" />
+
+And enable the API for the project.
+
+Then go to:  
 https://console.cloud.google.com/apis/credentials
 
 Create a new project or choose an existing one.
