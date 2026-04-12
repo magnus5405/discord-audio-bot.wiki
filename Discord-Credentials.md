@@ -59,14 +59,14 @@ Your bot is ready to be used by the application.
 # Discord server ID
 <img width="874" height="112" alt="image" src="https://github.com/user-attachments/assets/9904a9ff-d119-4396-a62c-c06aeaae4858" />
 
-To get a Discord server ID, you must first enable **Developer Mode** in Discord.
-
 You can also see the official Discord guide here:  
 [Where can I find my User/Server/Message ID?](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID#h_01HRSTXPS5FSFA0VWMY2CKGZXA)
 
 ## 1. Enable Developer Mode
 
 <img width="829" height="120" alt="image" src="https://github.com/user-attachments/assets/4a33d944-c751-4eb6-a191-d55a4be20469" />
+
+To get a Discord server ID, you must first enable **Developer Mode** in Discord.
 
 In Discord, go to:
 
