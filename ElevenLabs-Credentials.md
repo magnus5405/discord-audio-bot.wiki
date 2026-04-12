@@ -7,7 +7,17 @@ To use ElevenLabs for text-to-speech, you need an API key.
 Generate your API key here:  
 https://elevenlabs.io/app/api/api-keys
 
-Store the key in your application settings.
+<img width="874" height="193" alt="image" src="https://github.com/user-attachments/assets/e3c143f1-9163-43d3-a5ac-b9c25b8a20b3" />
+
+Click Create Key
+
+<img width="490" height="416" alt="image" src="https://github.com/user-attachments/assets/4019a1ae-868f-4601-94fb-1592f9246ee6" />
+
+Either choose unrestricted key or give it access to Text to Speech specifically.
+
+Click Create Key
+
+Copy and store the key in your application settings.
 
 - In the program settings, use it as your ElevenLabs API key
 - Or, in a `.env` file, use:
@@ -24,6 +34,8 @@ To select which voice a character should use, you need a **Voice ID**.
 
 Browse available voices here:  
 https://elevenlabs.io/app/api/voice-library
+
+<img width="585" height="422" alt="image" src="https://github.com/user-attachments/assets/08d822f5-9991-43d9-82a6-91aa52c1a222" />
 
 Copy the Voice ID of the voice you want to use and add it to character configuration in the settings.
 
