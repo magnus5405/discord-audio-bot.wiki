@@ -43,6 +43,15 @@ To add the bot to your server, open **Installation** in the left sidebar.
 
 <img width="864" height="238" alt="image" src="https://github.com/user-attachments/assets/3e91fc86-3723-4996-8510-3016516eb606" />
 
+Set the following scopes: `applications.commands`, `bot`, and permissions: `Change Nickname`, `Read Message History`, `Send Messages`, `Speak`, `Use Voice Activity` and `View Channels`.
+
+<img width="1396" height="378" alt="Screenshot 2026-04-13 215244" src="https://github.com/user-attachments/assets/281bc742-20f0-4890-8c63-bfed0136f1d1" />
+
+
+Choose Method: Guild install, to install it on your server
+
+<img width="688" height="205" alt="image" src="https://github.com/user-attachments/assets/84731f2e-be54-46b7-b35c-9eec5a0af20a" />
+
 Copy the install link and open it in your browser. Discord will then ask which server you want to add the bot to.
 
 <img width="367" height="598" alt="image" src="https://github.com/user-attachments/assets/debe57be-f704-4057-a38b-a215a730dff6" />
