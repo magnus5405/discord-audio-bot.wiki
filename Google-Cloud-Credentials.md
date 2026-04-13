@@ -110,6 +110,4 @@ GOOGLE_STT_LOCATION=eu
 
 You now have the credentials needed for Google Cloud Speech-to-Text.
 
-For best recognition quality, use **Speech-to-Text v2**.
-
 ---
