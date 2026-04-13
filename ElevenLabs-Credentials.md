@@ -35,9 +35,9 @@ To select which voice a character should use, you need a **Voice ID**.
 Browse available voices here:  
 https://elevenlabs.io/app/api/voice-library
 
-<img width="585" height="422" alt="image" src="https://github.com/user-attachments/assets/08d822f5-9991-43d9-82a6-91aa52c1a222" />
-
 Copy the Voice ID of the voice you want to use and add it to character configuration in the settings.
+
+<img width="585" height="422" alt="image" src="https://github.com/user-attachments/assets/08d822f5-9991-43d9-82a6-91aa52c1a222" />
 
 Custom voices require a **Starter subscription** or higher.
 
