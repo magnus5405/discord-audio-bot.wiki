@@ -3,7 +3,7 @@ To transcribe speech from the Discord voice channel, the application uses **Goog
  - For **v1**, an API key is enough.  
  - For **v2**, a service account is required.
 
-We recommend **v2** because the speech recognition quality is significantly better.
+**v2** is recommended because the speech recognition quality is significantly better.
 
 ---
 
